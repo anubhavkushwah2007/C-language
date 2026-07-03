@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(){
+float cp,sp;
+printf("\nEnter Cost price:");
+scanf("%f",&cp);
+printf("\nEnter Selling price:");
+scanf("%f",&sp);
+if(cp>sp){
+printf("There is Loss");
+}
+else if(sp>cp){
+printf("There is profit");
+}
+else{
+printf("Thre is no loss and no profit");
+}
+return  0;
+}
